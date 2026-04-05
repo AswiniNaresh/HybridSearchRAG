@@ -1,0 +1,12 @@
+{
+  "questions": [
+    "What does the word 'deep' in 'deep learning' refer?",
+    "Who introduced the time delay neural network (TDNN)? and when?",
+    "What are the key characteristics of artificial neural networks?",
+    "How do neural networks learn from data?",
+    "What is backpropagation and why is it important?",
+    "What are the applications of deep learning?",
+    "How do convolutional neural networks work?",
+    "What is the difference between supervised and unsupervised learning?"
+  ]
+}
